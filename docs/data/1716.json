@@ -1,0 +1,60 @@
+{
+ "id": 1716,
+ "date": "2026-12-12",
+ "formula_version": "2026-09-18",
+ "prompt_version": "2026-09-18",
+ "model": "gemini-3.6-flash",
+ "answer_b64": "67mE7LmY64uk",
+ "first_score": 53.07,
+ "fairness": 1.0,
+ "probe": 0.6,
+ "q_reach": 0.6,
+ "q_path": 0.0,
+ "probe_ranks": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "probe_n": 8,
+ "probe_words_b64": "67mbLOqxsOyauCzqt7jrprzsnpAs67CY7IKsLOyhsOuqhSztiKzrqoUs67O07J2064ukLOuTnOufrOuCmOuLpA==",
+ "broken": true,
+ "semantic_match": 4,
+ "semantic_match_eff": 4,
+ "matched_ranks": [
+  9,
+  10,
+  14,
+  16
+ ],
+ "direct_ranks": [
+  9,
+  10
+ ],
+ "kept_ranks": [
+  9,
+  10,
+  14,
+  16
+ ],
+ "echo_ranks": [],
+ "self_echo": 0,
+ "pos_b64": "64+Z7IKs",
+ "q_match": 0.207,
+ "weighted_ratio": 0.102,
+ "q_word": 1.0,
+ "playable": 8,
+ "grade": "red",
+ "weakest": "broken",
+ "reduced": false,
+ "dead_cards": [],
+ "outcome": null,
+ "fairness_reason_b64": "",
+ "probe_reason_b64": "65y77J20IOyJrOyatCDtjrjsnbTrgpgg6riw67O4IO2DkOyDieyWtOudvOq4sOuztOuLpOuKlCDruZvsnbTrgpgg7IOB7YOc7JeQIOq0gOugqOuQnCDri6jslrTrpbwg65ag7Jis66a0IOuVjCDsg53qsIHrgpjripQg64uo7Ja07J2064ukLg==",
+ "match_reason_b64": "7KO864+ZLeyCrOuPmSDqtIDqs4TsnbggJ+u5hOy2lOuLpCcoOeychCnsmYAg67mb7J20IO2Gte2VmOuKlCDsg4Htg5zsnbggJ+2bpO2VnCcoMTDsnIQpLCDruZvsnYQg64K064qUIOuMgOyDgeydtOuCmCDrrJjsgqzsnbggJ+yhsOqwgeuLrCcoMTTsnIQpLCAn7LSd7LSd7Z6IJygxNuychCkg65Ox7J20IOygleuLtSDrsKntlqXsnYQg6rCA66as7YKo64ukLg==",
+ "built_at": "2026-12-12T16:28:21+09:00"
+}
